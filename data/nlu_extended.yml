@@ -1,0 +1,297 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - hey there
+    - let's go
+    - hey dude
+    - goodmorning
+    - goodevening
+    - good afternoon
+    - assistant
+    - voice assistant
+    - lab assistant
+    - medical assistant
+    - hey champ
+    - hello champ
+    - hi champ
+    - champ
+
+- intent: goodbye
+  examples: |
+    - cu
+    - good by
+    - cee you later
+    - good night
+    - bye
+    - goodbye
+    - see you around
+    - bye bye
+    - see you later
+    - exit
+    - quit
+    - end session
+    - stop
+
+- intent: affirm
+  examples: |
+    - yes
+    - y
+    - indeed
+    - of course
+    - that sounds good
+    - correct
+    - right
+    - okay
+    - ok
+    - sure
+    - yeah
+    - yep
+    - absolutely
+    - definitely
+
+- intent: deny
+  examples: |
+    - no
+    - n
+    - never
+    - I don't think so
+    - don't like that
+    - no way
+    - not really
+    - not at all
+    - wrong
+    - incorrect
+    - false
+    - nope
+
+- intent: choose_action
+  examples: |
+    - I want to fill a form
+    - fill a form
+    - I need to fill a form
+    - start a form
+    - begin form
+    - form filling
+    - just chat
+    - let's chat
+    - talk to you
+    - conversation
+    - help me
+    - what can you do
+
+- intent: choose_template
+  examples: |
+    - [patient registration](template_name)
+    - [appointment booking](template_name)
+    - [medical history](template_name)
+    - [customer feedback](template_name)
+    - [employee onboarding](template_name)
+    - [hotel booking](template_name)
+    - [restaurant order](template_name)
+    - [international patient](template_name)
+    - patient registration
+    - appointment booking
+    - medical history
+    - customer feedback
+    - employee onboarding
+    - hotel booking
+    - restaurant order
+    - international patient
+
+- intent: provide_name
+  examples: |
+    - my name is [John](name)
+    - I'm [Sarah](name)
+    - call me [Mike](name)
+    - [David](name)
+    - [Emma](name)
+    - [Ashvin](name)
+    - [Priya](name)
+    - [Rajesh](name)
+    - [Mukund](name)
+    - [Anita](name)
+    - [Sunita](name)
+    - [Kumar](name)
+    - [Singh](name)
+    - [Patel](name)
+    - [Sharma](name)
+    - [Verma](name)
+    - [Gupta](name)
+    - [Malhotra](name)
+    - [Kapoor](name)
+    - [Reddy](name)
+    - [Naidu](name)
+    - [Iyer](name)
+    - [Menon](name)
+    - [Nair](name)
+
+- intent: provide_phone
+  examples: |
+    - my phone number is [123-456-7890](phone)
+    - [987-654-3210](phone)
+    - [555-123-4567](phone)
+    - [+1-555-123-4567](phone)
+    - [1234567890](phone)
+    - [9876543210](phone)
+    - [5551234567](phone)
+    - [+15551234567](phone)
+    - contact number [123-456-7890](phone)
+    - mobile [987-654-3210](phone)
+    - phone [555-123-4567](phone)
+
+- intent: provide_email
+  examples: |
+    - my email is [john@example.com](email)
+    - [sarah@example.com](email)
+    - [mike@company.com](email)
+    - [david@gmail.com](email)
+    - [emma@yahoo.com](email)
+    - [ashvin@test.com](email)
+    - [priya@work.com](email)
+    - email address [rajesh@example.com](email)
+    - contact email [mukund@test.com](email)
+
+- intent: provide_lab_value
+  examples: |
+    - [120](lab_value)
+    - [85](lab_value)
+    - [98.6](lab_value)
+    - [37.2](lab_value)
+    - [140/90](lab_value)
+    - [120/80](lab_value)
+    - [72](lab_value)
+    - [95](lab_value)
+    - lab value [120](lab_value)
+    - test result [85](lab_value)
+    - reading [98.6](lab_value)
+
+- intent: skip_field
+  examples: |
+    - skip
+    - next
+    - pass
+    - move on
+    - continue
+    - proceed
+    - skip this
+    - next question
+    - don't know
+    - not sure
+    - can't answer
+    - skip field
+
+- intent: repeat_field
+  examples: |
+    - repeat
+    - again
+    - say again
+    - what was that
+    - didn't hear
+    - can you repeat
+    - repeat question
+    - say that again
+    - what did you say
+    - repeat field
+
+- intent: go_back
+  examples: |
+    - back
+    - previous
+    - go back
+    - return
+    - last question
+    - previous question
+    - go back to previous
+    - return to previous
+    - back to last
+
+- intent: delete_answer
+  examples: |
+    - delete
+    - remove
+    - clear
+    - undo
+    - delete answer
+    - remove answer
+    - clear answer
+    - undo answer
+    - delete last
+    - remove last
+
+- intent: edit_answer
+  examples: |
+    - edit
+    - change
+    - correct
+    - fix
+    - modify
+    - spell
+    - spelling
+    - edit answer
+    - change answer
+    - correct answer
+    - fix answer
+    - modify answer
+
+- intent: help
+  examples: |
+    - help
+    - what can you do
+    - how does this work
+    - what are my options
+    - show me options
+    - what can I do
+    - how to use
+    - instructions
+    - guide
+    - tutorial
+
+- intent: set_language
+  examples: |
+    - change language to [English](language)
+    - switch to [Tamil](language)
+    - [Hindi](language)
+    - [German](language)
+    - [Korean](language)
+    - [Spanish](language)
+    - [French](language)
+    - [Japanese](language)
+    - [Chinese](language)
+    - [Portuguese](language)
+    - [Italian](language)
+    - [Russian](language)
+    - [Arabic](language)
+    - speak [English](language)
+    - use [Tamil](language)
+    - language [Hindi](language)
+
+- intent: chitchat
+  examples: |
+    - how are you
+    - what's up
+    - how's it going
+    - nice weather
+    - good day
+    - bad day
+    - feeling good
+    - feeling bad
+    - tired
+    - excited
+    - happy
+    - sad
+    - bored
+    - busy
+    - relaxed
+    - stressed
+    - worried
+    - confident
+    - nervous
+    - calm

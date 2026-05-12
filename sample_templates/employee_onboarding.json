@@ -1,0 +1,103 @@
+{
+  "name": "Employee Onboarding Form",
+  "title": "New Employee Information",
+  "order": 4,
+  "fields": [
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "fullName",
+      "dataType": "String",
+      "headerText": "Full Name",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "employeeId",
+      "dataType": "String",
+      "headerText": "Employee ID",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "dateOfBirth",
+      "dataType": "String",
+      "headerText": "Date of Birth",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "emailAddress",
+      "dataType": "String",
+      "headerText": "Email Address",
+      "validation": "email"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "phoneNumber",
+      "dataType": "Number",
+      "headerText": "Phone Number",
+      "validation": "number"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "department",
+      "dataType": "String",
+      "headerText": "Department",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "position",
+      "dataType": "String",
+      "headerText": "Job Position",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "startDate",
+      "dataType": "String",
+      "headerText": "Start Date",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "emergencyContact",
+      "dataType": "String",
+      "headerText": "Emergency Contact Name",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "emergencyPhone",
+      "dataType": "Number",
+      "headerText": "Emergency Contact Phone",
+      "validation": "number"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "bankAccount",
+      "dataType": "String",
+      "headerText": "Bank Account Number",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "address",
+      "dataType": "String",
+      "headerText": "Home Address",
+      "validation": "string"
+    }
+  ]
+}

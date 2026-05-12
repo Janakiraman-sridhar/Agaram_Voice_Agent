@@ -1,0 +1,22 @@
+{
+  "0": "affirm",
+  "1": "bot_challenge",
+  "2": "command_back",
+  "3": "command_delete",
+  "4": "command_help",
+  "5": "command_repeat",
+  "6": "command_save",
+  "7": "deny",
+  "8": "goodbye",
+  "9": "greet",
+  "10": "inform_age",
+  "11": "inform_blood_group",
+  "12": "inform_date",
+  "13": "inform_email",
+  "14": "inform_name",
+  "15": "inform_phone",
+  "16": "inform_relationship",
+  "17": "inform_temperature",
+  "18": "mood_great",
+  "19": "mood_unhappy"
+}

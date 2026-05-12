@@ -1,0 +1,174 @@
+{
+  "templateName": "Laboratory Comprehensive",
+  "description": "Comprehensive laboratory form with all medical and laboratory fields",
+  "fields": [
+    {
+      "field": "patient_name",
+      "headerText": "Patient Full Name",
+      "dataType": "String",
+      "required": true,
+      "order": 1
+    },
+    {
+      "field": "patient_age",
+      "headerText": "Patient Age",
+      "dataType": "Number",
+      "required": true,
+      "order": 2
+    },
+    {
+      "field": "patient_phone",
+      "headerText": "Patient Phone Number",
+      "dataType": "String",
+      "required": true,
+      "order": 3
+    },
+    {
+      "field": "patient_email",
+      "headerText": "Patient Email Address",
+      "dataType": "String",
+      "required": false,
+      "order": 4
+    },
+    {
+      "field": "blood_group",
+      "headerText": "Blood Group",
+      "dataType": "blood_group",
+      "required": true,
+      "order": 5
+    },
+    {
+      "field": "temperature",
+      "headerText": "Body Temperature",
+      "dataType": "Number",
+      "required": true,
+      "order": 6
+    },
+    {
+      "field": "blood_pressure",
+      "headerText": "Blood Pressure",
+      "dataType": "String",
+      "required": true,
+      "order": 7
+    },
+    {
+      "field": "heart_rate",
+      "headerText": "Heart Rate",
+      "dataType": "Number",
+      "required": true,
+      "order": 8
+    },
+    {
+      "field": "weight",
+      "headerText": "Body Weight",
+      "dataType": "Number",
+      "required": true,
+      "order": 9
+    },
+    {
+      "field": "height",
+      "headerText": "Body Height",
+      "dataType": "Number",
+      "required": true,
+      "order": 10
+    },
+    {
+      "field": "glucose_level",
+      "headerText": "Blood Glucose Level",
+      "dataType": "Number",
+      "required": true,
+      "order": 11
+    },
+    {
+      "field": "cholesterol_level",
+      "headerText": "Total Cholesterol Level",
+      "dataType": "Number",
+      "required": true,
+      "order": 12
+    },
+    {
+      "field": "allergies",
+      "headerText": "Known Allergies",
+      "dataType": "String",
+      "required": true,
+      "order": 13
+    },
+    {
+      "field": "current_medications",
+      "headerText": "Current Medications",
+      "dataType": "String",
+      "required": true,
+      "order": 14
+    },
+    {
+      "field": "medical_history",
+      "headerText": "Medical History",
+      "dataType": "String",
+      "required": true,
+      "order": 15
+    },
+    {
+      "field": "previous_surgeries",
+      "headerText": "Previous Surgeries",
+      "dataType": "String",
+      "required": true,
+      "order": 16
+    },
+    {
+      "field": "lifestyle_habits",
+      "headerText": "Lifestyle Habits",
+      "dataType": "String",
+      "required": true,
+      "order": 17
+    },
+    {
+      "field": "current_infections",
+      "headerText": "Current Infections",
+      "dataType": "String",
+      "required": true,
+      "order": 18
+    },
+    {
+      "field": "chronic_diseases",
+      "headerText": "Chronic Diseases",
+      "dataType": "String",
+      "required": true,
+      "order": 19
+    },
+    {
+      "field": "appointment_date",
+      "headerText": "Appointment Date",
+      "dataType": "Date",
+      "required": true,
+      "order": 20
+    },
+    {
+      "field": "appointment_time",
+      "headerText": "Appointment Time",
+      "dataType": "Time",
+      "required": true,
+      "order": 21
+    },
+    {
+      "field": "preferred_time",
+      "headerText": "Preferred Time for Future Appointments",
+      "dataType": "String",
+      "required": false,
+      "order": 22
+    },
+    {
+      "field": "emergency_contact",
+      "headerText": "Emergency Contact Name",
+      "dataType": "String",
+      "required": true,
+      "order": 23
+    },
+    {
+      "field": "emergency_phone",
+      "headerText": "Emergency Contact Phone",
+      "dataType": "String",
+      "required": true,
+      "order": 24
+    }
+  ]
+} 

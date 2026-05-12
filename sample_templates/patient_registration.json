@@ -1,0 +1,81 @@
+{
+  "name": "Patient Registration Form",
+  "title": "Patient Registration Information",
+  "order": 1,
+  "fields": [
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "patientName",
+      "dataType": "String",
+      "headerText": "Full Name",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "dateOfBirth",
+      "dataType": "String",
+      "headerText": "Date of Birth",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "phoneNumber",
+      "dataType": "Number",
+      "headerText": "Phone Number",
+      "validation": "phone",
+      "countryCode": "IN"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "emailAddress",
+      "dataType": "String",
+      "headerText": "Email Address",
+      "validation": "email"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "address",
+      "dataType": "String",
+      "headerText": "Home Address",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "emergencyContact",
+      "dataType": "String",
+      "headerText": "Emergency Contact Name",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "emergencyPhone",
+      "dataType": "Number",
+      "headerText": "Emergency Contact Phone",
+      "validation": "phone",
+      "countryCode": "IN"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "relationship",
+      "dataType": "String",
+      "headerText": "Relationship to Patient",
+      "validation": "string"
+    },
+    {
+      "Show": false,
+      "Type": "Text",
+      "field": "internalNotes",
+      "dataType": "String",
+      "headerText": "Internal Notes",
+      "validation": "string"
+    }
+  ]
+}

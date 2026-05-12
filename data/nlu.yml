@@ -1,0 +1,634 @@
+version: "3.1"
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+    - good evening
+    - hey there
+    - hi there
+    - hello assistant
+    - greetings
+    - good afternoon
+    - howdy
+    - what's up
+    - hey champ
+    - hello voice assistant
+    - hello lab assistant
+    - hello medical assistant
+    - start
+    - begin
+    - activate
+    - wake up
+    - listen
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+    - catch you later
+    - talk to you later
+    - see you soon
+    - see you next time
+    - I'm done
+    - that's all for now
+    - exit
+    - quit
+    - finish
+    - complete
+- intent: affirm
+  examples: |
+    - yes
+    - that's right
+    - correct
+    - absolutely
+    - of course
+    - sure
+    - yeah
+    - yup
+    - definitely
+    - that's true
+    - agreed
+    - confirmed
+    - okay
+    - ok
+    - fine
+- intent: deny
+  examples: |
+    - no
+    - nope
+    - not really
+    - never
+    - I don't think so
+    - no way
+    - not at all
+    - nah
+    - negative
+    - incorrect
+    - not correct
+    - don't
+- intent: choose_action
+  examples: |
+    - I want to fill a form
+    - let me fill the form
+    - fill a form
+    - I would like to chat
+    - just chat
+    - I want to chat
+    - let's chat
+    - let's fill a form
+    - can we fill a form
+    - can I fill a form
+    - start form filling
+    - start a form
+    - begin form
+    - begin chatting
+    - let's start chatting
+    - I want to start a form
+    - I want to start chatting
+    - can we chat
+    - chat with me
+    - I want to talk
+    - talk to me
+    - open chat
+    - open form
+    - initiate form
+    - initiate chat
+    - forms
+    - form
+    - fill forms
+    - data entry
+    - input
+    - record
+    - lab form
+    - medical form
+    - patient form
+    - clinical form
+    - laboratory
+    - lab
+    - medical
+    - clinical
+    - patient
+    - health
+- intent: choose_template
+  examples: |
+    - I want emergency contact template
+    - select blood test form
+    - choose the experiment template
+    - open the [contact](template_name) form
+    - pick [page 1](template_name)
+    - use the [appointment_booking](template_name) template
+    - use [customer_feedback](template_name)
+    - I want the [employee_onboarding](template_name) form
+    - select [hotel_booking](template_name)
+    - pick [medical_history](template_name)
+    - choose [patient_registration](template_name)
+    - open [restaurant_order](template_name)
+    - I want to use [appointment_booking](template_name)
+    - let's use [customer_feedback](template_name)
+    - can we use [employee_onboarding](template_name)
+    - start [hotel_booking](template_name)
+    - begin [medical_history](template_name)
+    - select [patient_registration](template_name)
+    - use [restaurant_order](template_name)
+    - select the second template
+    - pick the third form
+    - use the first one
+    - choose the last template
+    - select the fourth template
+- intent: provide_name
+  examples: |
+    - My name is [Ashvin](name)
+    - It's [Deepa](name)
+    - I am [Sanjay](name)
+    - [Priya](name)
+    - Call me [Rahul](name)
+    - [Ankit](name) here
+    - You can call me [Meena](name)
+    - [Vikram](name)
+    - [Asha](name)
+    - [Ravi](name)
+    - [Kiran](name)
+    - [Sita](name)
+    - [Arjun](name)
+    - [Lakshmi](name)
+    - [Manoj](name)
+    - [Divya](name)
+    - [Sunil](name)
+    - [Pooja](name)
+    - [Amit](name)
+    - [Neha](name)
+- intent: provide_phone
+  examples: |
+    - My number is [9876543210](phone)
+    - Call me at [7890123456](phone)
+    - [9123456780](phone)
+    - You can reach me at [9988776655](phone)
+    - [9001122334](phone)
+    - [8002233445](phone)
+    - [7003344556](phone)
+    - [6004455667](phone)
+    - [5005566778](phone)
+    - [4006677889](phone)
+    - [3007788990](phone)
+    - [2008899001](phone)
+    - [1009900112](phone)
+    - [1234567890](phone)
+    - [9876543211](phone)
+    - [8765432109](phone)
+    - [7654321098](phone)
+    - [6543210987](phone)
+    - [5432109876](phone)
+    - [4321098765](phone)
+- intent: provide_email
+  examples: |
+    - My email is [john.doe@example.com](email)
+    - [meghna@domain.org](email)
+    - Reach me at [abc.def@gmail.com](email)
+    - This is my email: [info123@mail.com](email)
+    - [ashvin@company.com](email)
+    - [deepa@work.org](email)
+    - [sanjay@personal.net](email)
+    - [priya@family.com](email)
+    - [rahul@school.edu](email)
+    - [ankit@business.in](email)
+    - [meena@service.co](email)
+    - [vikram@consultant.biz](email)
+    - [asha@ngo.org](email)
+    - [ravi@startup.ai](email)
+    - [kiran@project.dev](email)
+    - [sita@temple.org](email)
+    - [arjun@army.mil](email)
+    - [lakshmi@bank.com](email)
+    - [manoj@hospital.org](email)
+    - [divya@clinic.net](email)
+    - [sunil@travel.co](email)
+    - [pooja@event.com](email)
+    - [amit@music.in](email)
+    - [neha@art.org](email)
+- intent: provide_lab_value
+  examples: |
+    - The blood group is [B positive](lab_value)
+    - [A negative](lab_value) is my blood group
+    - My FBS is [96](lab_value)
+    - [120 mg/dL](lab_value) for FBS
+    - I got [7.2](lab_value) for pH
+    - [O positive](lab_value)
+    - [AB negative](lab_value)
+    - [B negative](lab_value)
+    - [O negative](lab_value)
+    - [A positive](lab_value)
+    - [AB positive](lab_value)
+    - [B+](lab_value)
+    - [O+](lab_value)
+    - [AB+](lab_value)
+    - [A-](lab_value)
+    - [B-](lab_value)
+    - [O-](lab_value)
+    - [AB-](lab_value)
+    - My blood group is [A+](lab_value)
+    - blood group is [B+](lab_value)
+    - [A+](lab_value)
+    - [B+](lab_value)
+    - [O+](lab_value)
+    - [AB+](lab_value)
+    - [A-](lab_value)
+    - [B-](lab_value)
+    - [O-](lab_value)
+    - [AB-](lab_value)
+    - My test result is [5.6](lab_value)
+    - [120](lab_value) is my test value
+    - [7.8](lab_value) for pH
+    - [positive](lab_value)
+    - [negative](lab_value)
+    - [normal](lab_value)
+    - [abnormal](lab_value)
+- intent: skip_field
+  examples: |
+    - skip
+    - skip this
+    - next question
+    - move on
+    - I don't want to answer
+    - can we skip
+    - let's skip
+    - pass
+    - go to next
+    - leave it
+    - not now
+    - I want to skip
+    - skip it
+    - ignore this
+    - don't ask this
+    - continue
+    - proceed
+- intent: repeat_field
+  examples: |
+    - repeat
+    - please repeat
+    - can you say that again?
+    - I missed it
+    - say that again
+    - repeat the question
+    - can you repeat
+    - could you repeat
+    - repeat please
+    - once more
+    - one more time
+    - say again
+    - repeat it
+    - replay
+    - restate
+- intent: go_back
+  examples: |
+    - go back
+    - previous question
+    - take me to the previous field
+    - back
+    - go to previous
+    - last question
+    - return to previous
+    - can we go back
+    - back up
+    - go back one step
+    - previous step
+    - earlier question
+    - return
+- intent: delete_answer
+  examples: |
+    - delete my last answer
+    - remove that
+    - clear previous response
+    - delete
+    - remove
+    - erase last
+    - delete previous
+    - clear last
+    - undo last
+    - undo previous
+    - delete it
+    - remove my answer
+    - clear it
+    - cancel
+- intent: chitchat
+  examples: |
+    - how are you?
+    - what's up?
+    - tell me a joke
+    - who made you?
+    - what can you do?
+    - tell me something interesting
+    - do you like music?
+    - what's your name?
+    - can you help me?
+    - what is your purpose?
+    - are you a robot?
+    - do you have feelings?
+    - tell me about yourself
+    - do you know any facts?
+    - can you sing?
+    - do you like sports?
+    - what languages do you speak?
+    - do you have friends?
+    - what's your favorite color?
+    - do you sleep?
+    - can you dance?
+    - tell me something fun
+    - do you like jokes?
+    - tell me a fact
+    - do you like science?
+    - do you like labs?
+    - do you like hospitals?
+    - do you like doctors?
+    - do you like patients?
+- intent: help
+  examples: |
+    - help
+    - assist
+    - support
+    - what can you do
+    - guide
+    - instructions
+    - how do I use this
+    - what are the commands
+    - what can I say
+    - show me options
+    - show help
+    - I need help
+    - can you help me
+- intent: set_language
+  examples: |
+    - change language
+    - set language to English
+    - set language to Tamil
+    - set language to Hindi
+    - switch to English
+    - switch to Tamil
+    - switch to Hindi
+    - I want to speak in English
+    - I want to speak in Tamil
+    - I want to speak in Hindi
+    - speak in English
+    - speak in Tamil
+    - speak in Hindi
+    - set language to German
+    - set language to Korean
+    - set language to Spanish
+    - set language to French
+    - set language to Japanese
+    - set language to Chinese
+    - set language to Portuguese
+    - set language to Italian
+    - set language to Russian
+    - set language to Arabic
+    - switch to German
+    - switch to Korean
+    - switch to Spanish
+    - switch to French
+    - switch to Japanese
+    - switch to Chinese
+    - switch to Portuguese
+    - switch to Italian
+    - switch to Russian
+    - switch to Arabic
+    - I want to speak in German
+    - I want to speak in Korean
+    - I want to speak in Spanish
+    - I want to speak in French
+    - I want to speak in Japanese
+    - I want to speak in Chinese
+    - I want to speak in Portuguese
+    - I want to speak in Italian
+    - I want to speak in Russian
+    - I want to speak in Arabic
+    - speak in German
+    - speak in Korean
+    - speak in Spanish
+    - speak in French
+    - speak in Japanese
+    - speak in Chinese
+    - speak in Portuguese
+    - speak in Italian
+    - speak in Russian
+    - speak in Arabic
+    - change to German
+    - change to Korean
+    - change to Spanish
+    - change to French
+    - change to Japanese
+    - change to Chinese
+    - change to Portuguese
+    - change to Italian
+    - change to Russian
+    - change to Arabic
+    - use German
+    - use Korean
+    - use Spanish
+    - use French
+    - use Japanese
+    - use Chinese
+    - use Portuguese
+    - use Italian
+    - use Russian
+    - use Arabic
+- intent: provide_date
+  examples: |
+    - the date is [2023-12-01](date)
+    - [tomorrow](date)
+    - [today](date)
+    - [yesterday](date)
+    - [next Monday](date)
+    - [last Friday](date)
+    - [December 1st](date)
+    - [1st December](date)
+    - [1/12/2023](date)
+    - [12/01/2023](date)
+    - [2023/12/01](date)
+    - [2023.12.01](date)
+    - [1 December 2023](date)
+    - [December 1, 2023](date)
+- intent: provide_time
+  examples: |
+    - the time is [10:30 AM](time)
+    - [2 PM](time)
+    - [14:00](time)
+    - [noon](time)
+    - [midnight](time)
+    - [morning](time)
+    - [evening](time)
+    - [afternoon](time)
+    - [night](time)
+    - [now](time)
+- intent: provide_address
+  examples: |
+    - my address is [123 Main St, Chennai](address)
+    - [456 Park Avenue, Mumbai](address)
+    - [789 Hospital Road, Delhi](address)
+    - [Bangalore, Karnataka](address)
+    - [Hyderabad, Telangana](address)
+    - [Kolkata, West Bengal](address)
+    - [Pune, Maharashtra](address)
+    - [Ahmedabad, Gujarat](address)
+    - [Coimbatore, Tamil Nadu](address)
+    - [Madurai, Tamil Nadu](address)
+- intent: provide_age
+  examples: |
+    - I am [25](age) years old
+    - [30](age)
+    - [forty](age)
+    - [18](age)
+    - [sixty five](age)
+    - [50](age)
+    - [twenty two](age)
+    - [thirty three](age)
+    - [forty four](age)
+    - [fifty five](age)
+    - [sixty six](age)
+    - [seventy seven](age)
+    - [eighty eight](age)
+    - [ninety nine](age)
+- intent: provide_gender
+  examples: |
+    - I am [male](gender)
+    - I am [female](gender)
+    - [male](gender)
+    - [female](gender)
+    - [other](gender)
+    - [transgender](gender)
+    - [non-binary](gender)
+    - [prefer not to say](gender)
+- intent: provide_id_number
+  examples: |
+    - my ID is [123456789012](id_number)
+    - [987654321098](id_number)
+    - [A1234567](id_number)
+    - [B9876543](id_number)
+    - [ID12345](id_number)
+    - [LAB98765](id_number)
+    - [PAT123456](id_number)
+    - [Aadhaar number is 123456789012](id_number)
+    - [PAN number is ABCDE1234F](id_number)
+    - [passport number is M1234567](id_number)
+- intent: provide_symptoms
+  examples: |
+    - I have [fever](symptoms)
+    - [cough](symptoms)
+    - [headache](symptoms)
+    - [cold](symptoms)
+    - [sore throat](symptoms)
+    - [body pain](symptoms)
+    - [fatigue](symptoms)
+    - [vomiting](symptoms)
+    - [diarrhea](symptoms)
+    - [nausea](symptoms)
+    - [dizziness](symptoms)
+    - [chest pain](symptoms)
+    - [shortness of breath](symptoms)
+    - [rash](symptoms)
+    - [itching](symptoms)
+    - [swelling](symptoms)
+- intent: provide_doctor_name
+  examples: |
+    - my doctor's name is [Dr. Kumar](doctor_name)
+    - [Dr. Suresh](doctor_name)
+    - [Dr. Priya](doctor_name)
+    - [Dr. Anil](doctor_name)
+    - [Dr. Meena](doctor_name)
+    - [Dr. Ravi](doctor_name)
+    - [Dr. Lakshmi](doctor_name)
+    - [Dr. Arjun](doctor_name)
+    - [Dr. Deepa](doctor_name)
+    - [Dr. Sanjay](doctor_name)
+- intent: provide_test_type
+  examples: |
+    - I need a [CBC](test_type) test
+    - [LFT](test_type)
+    - [KFT](test_type)
+    - [thyroid](test_type)
+    - [blood sugar](test_type)
+    - [lipid profile](test_type)
+    - [urine test](test_type)
+    - [ECG](test_type)
+    - [X-ray](test_type)
+    - [MRI](test_type)
+    - [CT scan](test_type)
+    - [ultrasound](test_type)
+    - [biopsy](test_type)
+    - [stool test](test_type)
+    - [sputum test](test_type)
+- intent: provide_sample_type
+  examples: |
+    - the sample is [blood](sample_type)
+    - [urine](sample_type)
+    - [saliva](sample_type)
+    - [stool](sample_type)
+    - [sputum](sample_type)
+    - [tissue](sample_type)
+    - [swab](sample_type)
+    - [plasma](sample_type)
+    - [serum](sample_type)
+    - [CSF](sample_type)
+    - [bone marrow](sample_type)
+- intent: provide_payment_info
+  examples: |
+    - payment by [cash](payment_info)
+    - payment by [card](payment_info)
+    - payment by [UPI](payment_info)
+    - payment by [net banking](payment_info)
+    - payment by [cheque](payment_info)
+    - payment by [insurance](payment_info)
+    - I will pay by [cash](payment_info)
+    - I will pay by [card](payment_info)
+    - I will pay by [UPI](payment_info)
+    - I will pay by [net banking](payment_info)
+    - I will pay by [cheque](payment_info)
+    - I will pay by [insurance](payment_info)
+- intent: cancel_form
+  examples: |
+    - cancel the form
+    - cancel form filling
+    - stop form
+    - abort form
+    - quit form
+    - exit form
+    - don't save the form
+    - discard form
+    - cancel
+- intent: save_form
+  examples: |
+    - save the form
+    - save form
+    - submit form
+    - finish form
+    - complete form
+    - done with form
+    - save
+    - submit
+    - finish
+    - complete
+- intent: confirm_submission
+  examples: |
+    - yes, submit
+    - confirm submission
+    - confirm
+    - yes, save
+    - yes, finish
+    - yes, complete
+    - submit now
+    - save now
+    - finish now
+    - complete now
+- intent: provide_feedback
+  examples: |
+    - feedback
+    - I want to give feedback
+    - I have feedback
+    - here is my feedback
+    - let me give feedback
+    - I want to share feedback
+    - I want to provide feedback
+    - can I give feedback
+    - can I share feedback
+    - can I provide feedback

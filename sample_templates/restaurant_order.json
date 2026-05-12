@@ -1,0 +1,95 @@
+{
+  "name": "Restaurant Order Form",
+  "title": "Place Your Order",
+  "order": 6,
+  "fields": [
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "customerName",
+      "dataType": "String",
+      "headerText": "Customer Name",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "phoneNumber",
+      "dataType": "Number",
+      "headerText": "Phone Number",
+      "validation": "number"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "deliveryAddress",
+      "dataType": "String",
+      "headerText": "Delivery Address",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "appetizer",
+      "dataType": "String",
+      "headerText": "Appetizer Choice",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "mainCourse",
+      "dataType": "String",
+      "headerText": "Main Course",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "sideDish",
+      "dataType": "String",
+      "headerText": "Side Dish",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "beverage",
+      "dataType": "String",
+      "headerText": "Beverage",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "dessert",
+      "dataType": "String",
+      "headerText": "Dessert",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "specialInstructions",
+      "dataType": "String",
+      "headerText": "Special Instructions",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "preferredTime",
+      "dataType": "String",
+      "headerText": "Preferred Delivery Time",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "paymentMethod",
+      "dataType": "String",
+      "headerText": "Payment Method",
+      "validation": "string"
+    }
+  ]
+}

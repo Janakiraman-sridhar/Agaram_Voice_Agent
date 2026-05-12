@@ -1,0 +1,95 @@
+{
+  "name": "Hotel Booking Form",
+  "title": "Reserve Your Stay",
+  "order": 7,
+  "fields": [
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "guestName",
+      "dataType": "String",
+      "headerText": "Guest Name",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "emailAddress",
+      "dataType": "String",
+      "headerText": "Email Address",
+      "validation": "email"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "phoneNumber",
+      "dataType": "Number",
+      "headerText": "Phone Number",
+      "validation": "number"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "checkInDate",
+      "dataType": "String",
+      "headerText": "Check-in Date",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "checkOutDate",
+      "dataType": "String",
+      "headerText": "Check-out Date",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "roomType",
+      "dataType": "String",
+      "headerText": "Room Type",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "numberOfGuests",
+      "dataType": "String",
+      "headerText": "Number of Guests",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "specialRequests",
+      "dataType": "String",
+      "headerText": "Special Requests",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "arrivalTime",
+      "dataType": "String",
+      "headerText": "Expected Arrival Time",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "paymentMethod",
+      "dataType": "String",
+      "headerText": "Payment Method",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "loyaltyNumber",
+      "dataType": "String",
+      "headerText": "Loyalty Program Number",
+      "validation": "string"
+    }
+  ]
+}

@@ -1,0 +1,573 @@
+{
+  "templateName": "Laboratory Comprehensive Advanced",
+  "description": "Advanced comprehensive laboratory form with dropdown fields and complex data types",
+  "fields": [
+    {
+      "field": "patient_name",
+      "headerText": "Patient Full Name",
+      "dataType": "String",
+      "required": true,
+      "order": 1
+    },
+    {
+      "field": "patient_age",
+      "headerText": "Patient Age",
+      "dataType": "Number",
+      "required": true,
+      "order": 2
+    },
+    {
+      "field": "gender",
+      "headerText": "Gender",
+      "dataType": "String",
+      "required": true,
+      "order": 3
+    },
+    {
+      "field": "marital_status",
+      "headerText": "Marital Status",
+      "dataType": "String",
+      "required": true,
+      "order": 4
+    },
+    {
+      "field": "patient_phone",
+      "headerText": "Patient Phone Number",
+      "dataType": "String",
+      "required": true,
+      "order": 5
+    },
+    {
+      "field": "patient_email",
+      "headerText": "Patient Email Address",
+      "dataType": "String",
+      "required": false,
+      "order": 6
+    },
+    {
+      "field": "address",
+      "headerText": "Home Address",
+      "dataType": "String",
+      "required": true,
+      "order": 7
+    },
+    {
+      "field": "education_level",
+      "headerText": "Education Level",
+      "dataType": "String",
+      "required": true,
+      "order": 8
+    },
+    {
+      "field": "employment_status",
+      "headerText": "Employment Status",
+      "dataType": "String",
+      "required": true,
+      "order": 9
+    },
+    {
+      "field": "income_level",
+      "headerText": "Annual Income Level",
+      "dataType": "String",
+      "required": true,
+      "order": 10
+    },
+    {
+      "field": "blood_group",
+      "headerText": "Blood Group",
+      "dataType": "blood_group",
+      "required": true,
+      "order": 11
+    },
+    {
+      "field": "temperature",
+      "headerText": "Body Temperature",
+      "dataType": "Number",
+      "required": true,
+      "order": 12
+    },
+    {
+      "field": "blood_pressure",
+      "headerText": "Blood Pressure",
+      "dataType": "String",
+      "required": true,
+      "order": 13
+    },
+    {
+      "field": "heart_rate",
+      "headerText": "Heart Rate",
+      "dataType": "Number",
+      "required": true,
+      "order": 14
+    },
+    {
+      "field": "weight",
+      "headerText": "Body Weight",
+      "dataType": "Number",
+      "required": true,
+      "order": 15
+    },
+    {
+      "field": "height",
+      "headerText": "Body Height",
+      "dataType": "Number",
+      "required": true,
+      "order": 16
+    },
+    {
+      "field": "glucose_level",
+      "headerText": "Blood Glucose Level",
+      "dataType": "Number",
+      "required": true,
+      "order": 17
+    },
+    {
+      "field": "cholesterol_level",
+      "headerText": "Total Cholesterol Level",
+      "dataType": "Number",
+      "required": true,
+      "order": 18
+    },
+    {
+      "field": "smoking_status",
+      "headerText": "Smoking Status",
+      "dataType": "smoking_status",
+      "required": true,
+      "order": 19
+    },
+    {
+      "field": "alcohol_consumption",
+      "headerText": "Alcohol Consumption",
+      "dataType": "alcohol_consumption",
+      "required": true,
+      "order": 20
+    },
+    {
+      "field": "exercise_frequency",
+      "headerText": "Exercise Frequency",
+      "dataType": "exercise_frequency",
+      "required": true,
+      "order": 21
+    },
+    {
+      "field": "diet_type",
+      "headerText": "Diet Type",
+      "dataType": "diet_type",
+      "required": true,
+      "order": 22
+    },
+    {
+      "field": "sleep_quality",
+      "headerText": "Sleep Quality",
+      "dataType": "sleep_quality",
+      "required": true,
+      "order": 23
+    },
+    {
+      "field": "stress_level",
+      "headerText": "Stress Level",
+      "dataType": "stress_level",
+      "required": true,
+      "order": 24
+    },
+    {
+      "field": "pain_level",
+      "headerText": "Current Pain Level",
+      "dataType": "String",
+      "required": true,
+      "order": 25
+    },
+    {
+      "field": "allergies",
+      "headerText": "Known Allergies",
+      "dataType": "String",
+      "required": true,
+      "order": 26
+    },
+    {
+      "field": "allergy_severity",
+      "headerText": "Most Severe Allergy Level",
+      "dataType": "String",
+      "required": true,
+      "order": 27
+    },
+    {
+      "field": "current_medications",
+      "headerText": "Current Medications",
+      "dataType": "String",
+      "required": true,
+      "order": 28
+    },
+    {
+      "field": "medication_frequency",
+      "headerText": "Most Common Medication Frequency",
+      "dataType": "String",
+      "required": true,
+      "order": 29
+    },
+    {
+      "field": "medication_compliance",
+      "headerText": "Medication Compliance",
+      "dataType": "String",
+      "required": true,
+      "order": 30
+    },
+    {
+      "field": "side_effects",
+      "headerText": "Current Side Effects",
+      "dataType": "String",
+      "required": true,
+      "order": 31
+    },
+    {
+      "field": "medical_history",
+      "headerText": "Medical History",
+      "dataType": "String",
+      "required": true,
+      "order": 32
+    },
+    {
+      "field": "previous_surgeries",
+      "headerText": "Previous Surgeries",
+      "dataType": "String",
+      "required": true,
+      "order": 33
+    },
+    {
+      "field": "surgery_type",
+      "headerText": "Most Recent Surgery Type",
+      "dataType": "String",
+      "required": true,
+      "order": 34
+    },
+    {
+      "field": "recovery_status",
+      "headerText": "Recovery Status from Surgery",
+      "dataType": "String",
+      "required": true,
+      "order": 35
+    },
+    {
+      "field": "lifestyle_habits",
+      "headerText": "Lifestyle Habits",
+      "dataType": "String",
+      "required": true,
+      "order": 36
+    },
+    {
+      "field": "current_infections",
+      "headerText": "Current Infections",
+      "dataType": "String",
+      "required": true,
+      "order": 37
+    },
+    {
+      "field": "chronic_diseases",
+      "headerText": "Chronic Diseases",
+      "dataType": "String",
+      "required": true,
+      "order": 38
+    },
+    {
+      "field": "treatment_effectiveness",
+      "headerText": "Current Treatment Effectiveness",
+      "dataType": "String",
+      "required": true,
+      "order": 39
+    },
+    {
+      "field": "quality_of_life",
+      "headerText": "Overall Quality of Life",
+      "dataType": "String",
+      "required": true,
+      "order": 40
+    },
+    {
+      "field": "mobility_level",
+      "headerText": "Mobility Level",
+      "dataType": "String",
+      "required": true,
+      "order": 41
+    },
+    {
+      "field": "cognitive_function",
+      "headerText": "Cognitive Function",
+      "dataType": "String",
+      "required": true,
+      "order": 42
+    },
+    {
+      "field": "emotional_wellbeing",
+      "headerText": "Emotional Wellbeing",
+      "dataType": "String",
+      "required": true,
+      "order": 43
+    },
+    {
+      "field": "social_support",
+      "headerText": "Social Support Level",
+      "dataType": "String",
+      "required": true,
+      "order": 44
+    },
+    {
+      "field": "financial_stress",
+      "headerText": "Financial Stress Level",
+      "dataType": "String",
+      "required": true,
+      "order": 45
+    },
+    {
+      "field": "access_to_care",
+      "headerText": "Access to Healthcare",
+      "dataType": "String",
+      "required": true,
+      "order": 46
+    },
+    {
+      "field": "health_literacy",
+      "headerText": "Health Literacy Level",
+      "dataType": "String",
+      "required": true,
+      "order": 47
+    },
+    {
+      "field": "technology_comfort",
+      "headerText": "Technology Comfort Level",
+      "dataType": "String",
+      "required": true,
+      "order": 48
+    },
+    {
+      "field": "preferred_communication",
+      "headerText": "Preferred Communication Method",
+      "dataType": "String",
+      "required": true,
+      "order": 49
+    },
+    {
+      "field": "cultural_background",
+      "headerText": "Cultural Background",
+      "dataType": "String",
+      "required": true,
+      "order": 50
+    },
+    {
+      "field": "religious_preference",
+      "headerText": "Religious Preference",
+      "dataType": "String",
+      "required": true,
+      "order": 51
+    },
+    {
+      "field": "sexual_orientation",
+      "headerText": "Sexual Orientation",
+      "dataType": "String",
+      "required": true,
+      "order": 52
+    },
+    {
+      "field": "disability_status",
+      "headerText": "Disability Status",
+      "dataType": "String",
+      "required": true,
+      "order": 53
+    },
+    {
+      "field": "veteran_status",
+      "headerText": "Veteran Status",
+      "dataType": "String",
+      "required": true,
+      "order": 54
+    },
+    {
+      "field": "insurance_type",
+      "headerText": "Insurance Type",
+      "dataType": "String",
+      "required": true,
+      "order": 55
+    },
+    {
+      "field": "primary_care_provider",
+      "headerText": "Primary Care Provider",
+      "dataType": "String",
+      "required": true,
+      "order": 56
+    },
+    {
+      "field": "specialist_care",
+      "headerText": "Specialist Care",
+      "dataType": "String",
+      "required": true,
+      "order": 57
+    },
+    {
+      "field": "emergency_room_visits",
+      "headerText": "Emergency Room Visits (Past Year)",
+      "dataType": "String",
+      "required": true,
+      "order": 58
+    },
+    {
+      "field": "hospitalizations",
+      "headerText": "Hospitalizations (Past Year)",
+      "dataType": "String",
+      "required": true,
+      "order": 59
+    },
+    {
+      "field": "medication_count",
+      "headerText": "Number of Current Medications",
+      "dataType": "String",
+      "required": true,
+      "order": 60
+    },
+    {
+      "field": "supplement_use",
+      "headerText": "Supplement Use",
+      "dataType": "String",
+      "required": true,
+      "order": 61
+    },
+    {
+      "field": "alternative_medicine",
+      "headerText": "Alternative Medicine Use",
+      "dataType": "String",
+      "required": true,
+      "order": 62
+    },
+    {
+      "field": "mental_health_history",
+      "headerText": "Mental Health History",
+      "dataType": "String",
+      "required": true,
+      "order": 63
+    },
+    {
+      "field": "substance_use",
+      "headerText": "Substance Use",
+      "dataType": "String",
+      "required": true,
+      "order": 64
+    },
+    {
+      "field": "domestic_violence",
+      "headerText": "Domestic Violence History",
+      "dataType": "String",
+      "required": true,
+      "order": 65
+    },
+    {
+      "field": "housing_status",
+      "headerText": "Housing Status",
+      "dataType": "String",
+      "required": true,
+      "order": 66
+    },
+    {
+      "field": "transportation",
+      "headerText": "Transportation Method",
+      "dataType": "String",
+      "required": true,
+      "order": 67
+    },
+    {
+      "field": "food_security",
+      "headerText": "Food Security",
+      "dataType": "String",
+      "required": true,
+      "order": 68
+    },
+    {
+      "field": "health_goals",
+      "headerText": "Primary Health Goals",
+      "dataType": "String",
+      "required": true,
+      "order": 69
+    },
+    {
+      "field": "barriers_to_care",
+      "headerText": "Barriers to Healthcare",
+      "dataType": "String",
+      "required": true,
+      "order": 70
+    },
+    {
+      "field": "health_priorities",
+      "headerText": "Health Priorities",
+      "dataType": "String",
+      "required": true,
+      "order": 71
+    },
+    {
+      "field": "appointment_date",
+      "headerText": "Appointment Date",
+      "dataType": "Date",
+      "required": true,
+      "order": 72
+    },
+    {
+      "field": "appointment_time",
+      "headerText": "Appointment Time",
+      "dataType": "Time",
+      "required": true,
+      "order": 73
+    },
+    {
+      "field": "urgency_level",
+      "headerText": "Appointment Urgency Level",
+      "dataType": "String",
+      "required": true,
+      "order": 74
+    },
+    {
+      "field": "appointment_type",
+      "headerText": "Appointment Type",
+      "dataType": "String",
+      "required": true,
+      "order": 75
+    },
+    {
+      "field": "payment_method",
+      "headerText": "Preferred Payment Method",
+      "dataType": "String",
+      "required": true,
+      "order": 76
+    },
+    {
+      "field": "language_preference",
+      "headerText": "Language Preference",
+      "dataType": "String",
+      "required": true,
+      "order": 77
+    },
+    {
+      "field": "contact_preference",
+      "headerText": "Contact Preference",
+      "dataType": "String",
+      "required": true,
+      "order": 78
+    },
+    {
+      "field": "emergency_contact",
+      "headerText": "Emergency Contact Name",
+      "dataType": "String",
+      "required": true,
+      "order": 79
+    },
+    {
+      "field": "emergency_contact_relationship",
+      "headerText": "Emergency Contact Relationship",
+      "dataType": "String",
+      "required": true,
+      "order": 80
+    },
+    {
+      "field": "emergency_phone",
+      "headerText": "Emergency Contact Phone",
+      "dataType": "String",
+      "required": true,
+      "order": 81
+    }
+  ]
+} 

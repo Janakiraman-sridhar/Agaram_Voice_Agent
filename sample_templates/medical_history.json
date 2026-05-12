@@ -1,0 +1,79 @@
+{
+  "name": "Medical History Form",
+  "title": "Patient Medical History",
+  "order": 2,
+  "fields": [
+    {
+      "Show": true,
+      "Type": "Dropdown",
+      "field": "bloodGroup",
+      "dataType": "blood_group",
+      "headerText": "Blood Group",
+      "validation": "dropdown"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "allergies",
+      "dataType": "String",
+      "headerText": "Known Allergies",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "currentMedications",
+      "dataType": "String",
+      "headerText": "Current Medications",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "previousSurgeries",
+      "dataType": "String",
+      "headerText": "Previous Surgeries",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "familyHistory",
+      "dataType": "String",
+      "headerText": "Family Medical History",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "lifestyleHabits",
+      "dataType": "String",
+      "headerText": "Lifestyle Habits",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "occupation",
+      "dataType": "String",
+      "headerText": "Occupation",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "insuranceProvider",
+      "dataType": "String",
+      "headerText": "Insurance Provider",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "policyNumber",
+      "dataType": "String",
+      "headerText": "Policy Number",
+      "validation": "string"
+    }
+  ]
+}

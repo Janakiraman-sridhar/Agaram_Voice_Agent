@@ -1,0 +1,146 @@
+version: "3.1"
+stories:
+- story: greet and choose action
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: choose_action
+  - action: utter_choose_action
+
+- story: choose template and provide name
+  steps:
+  - intent: choose_template
+    entities:
+      - template_name: "contact"
+  - action: utter_choose_template
+  - intent: provide_name
+    entities:
+      - name: "Ashvin"
+  - action: utter_provide_name
+
+- story: form filling with skip and repeat
+  steps:
+  - intent: choose_action
+  - action: utter_choose_action
+  - intent: choose_template
+    entities:
+      - template_name: "blood test"
+  - action: utter_choose_template
+  - intent: provide_name
+    entities:
+      - name: "Deepa"
+  - action: utter_provide_name
+  - intent: skip_field
+  - action: utter_skip_field
+  - intent: provide_phone
+    entities:
+      - phone: "9876543210"
+  - action: utter_provide_phone
+  - intent: repeat_field
+  - action: utter_repeat_field
+  - intent: provide_email
+    entities:
+      - email: "deepa@example.com"
+  - action: utter_provide_email
+
+- story: go back and delete answer
+  steps:
+  - intent: provide_lab_value
+    entities:
+      - lab_value: "120 mg/dL"
+  - action: utter_provide_lab_value
+  - intent: go_back
+  - action: utter_go_back
+  - intent: delete_answer
+  - action: utter_delete_answer
+
+- story: chitchat during form
+  steps:
+  - intent: choose_action
+  - action: utter_choose_action
+  - intent: chitchat
+  - action: utter_chitchat
+  - intent: provide_name
+    entities:
+      - name: "Rahul"
+  - action: utter_provide_name
+
+- story: goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: help and set language
+  steps:
+  - intent: help
+  - action: utter_help
+  - intent: set_language
+    entities:
+      - language: "Tamil"
+  - action: utter_set_language
+
+- story: provide date, time, address
+  steps:
+  - intent: provide_date
+    entities:
+      - date: "2023-12-01"
+  - action: utter_provide_date
+  - intent: provide_time
+    entities:
+      - time: "10:30 AM"
+  - action: utter_provide_time
+  - intent: provide_address
+    entities:
+      - address: "123 Main St, Chennai"
+  - action: utter_provide_address
+
+- story: provide age, gender, id number
+  steps:
+  - intent: provide_age
+    entities:
+      - age: "25"
+  - action: utter_provide_age
+  - intent: provide_gender
+    entities:
+      - gender: "male"
+  - action: utter_provide_gender
+  - intent: provide_id_number
+    entities:
+      - id_number: "123456789012"
+  - action: utter_provide_id_number
+
+- story: provide symptoms, doctor, test, sample, payment
+  steps:
+  - intent: provide_symptoms
+    entities:
+      - symptoms: "fever"
+  - action: utter_provide_symptoms
+  - intent: provide_doctor_name
+    entities:
+      - doctor_name: "Dr. Kumar"
+  - action: utter_provide_doctor_name
+  - intent: provide_test_type
+    entities:
+      - test_type: "CBC"
+  - action: utter_provide_test_type
+  - intent: provide_sample_type
+    entities:
+      - sample_type: "blood"
+  - action: utter_provide_sample_type
+  - intent: provide_payment_info
+    entities:
+      - payment_info: "cash"
+  - action: utter_provide_payment_info
+
+- story: cancel, save, confirm, feedback
+  steps:
+  - intent: cancel_form
+  - action: utter_cancel_form
+  - intent: save_form
+  - action: utter_save_form
+  - intent: confirm_submission
+  - action: utter_confirm_submission
+  - intent: provide_feedback
+    entities:
+      - feedback: "Great assistant!"
+  - action: utter_provide_feedback

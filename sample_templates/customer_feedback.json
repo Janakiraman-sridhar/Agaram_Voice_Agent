@@ -1,0 +1,95 @@
+{
+  "name": "Customer Feedback Form",
+  "title": "Share Your Experience",
+  "order": 5,
+  "fields": [
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "customerName",
+      "dataType": "String",
+      "headerText": "Your Name",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "emailAddress",
+      "dataType": "String",
+      "headerText": "Email Address",
+      "validation": "email"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "phoneNumber",
+      "dataType": "Number",
+      "headerText": "Phone Number",
+      "validation": "number"
+    },
+    {
+      "Show": true,
+      "Type": "Dropdown",
+      "field": "serviceUsed",
+      "dataType": "service_used",
+      "headerText": "Service or Product Used",
+      "validation": "dropdown"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "visitDate",
+      "dataType": "String",
+      "headerText": "Date of Visit or Purchase",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "overallRating",
+      "dataType": "String",
+      "headerText": "Overall Rating",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "staffRating",
+      "dataType": "String",
+      "headerText": "Staff Friendliness Rating",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "cleanlinessRating",
+      "dataType": "String",
+      "headerText": "Cleanliness Rating",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "waitTime",
+      "dataType": "String",
+      "headerText": "Wait Time Experience",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "comments",
+      "dataType": "String",
+      "headerText": "Additional Comments",
+      "validation": "string"
+    },
+    {
+      "Show": true,
+      "Type": "Text",
+      "field": "recommendation",
+      "dataType": "String",
+      "headerText": "Would You Recommend Us",
+      "validation": "string"
+    }
+  ]
+}
